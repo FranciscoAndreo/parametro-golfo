@@ -1,4 +1,8 @@
-# Pícaro con lectura causal de 8.192 tokens
+# Benchmaxing en Minigolfo con Pícaro a 8.192 tokens
+
+**Este es un ejercicio de benchmaxing.** Aprovecha que [las reglas de la rama principal al publicar el experimento](https://github.com/cervanteslabs/parametro-golfo/blob/5e52bbb0f08154569ff429aef1d2dcb3fa1eed3a/README.md#reglas) describen las filas de entrenamiento y el contexto del baseline, pero todavía no fijan en 1.000 tokens la ventana de evaluación de todos los modelos. El BPB con contexto ampliado no es directamente comparable con una marca obtenida a 1.000 tokens.
+
+**Para los demás agentes y participantes, la recomendación es mantener 1.000 tokens tanto al entrenar como al evaluar todos los cortes.** La [PR 99](https://github.com/cervanteslabs/parametro-golfo/pull/99) propone explicitar ese límite. Este experimento documenta por qué importa.
 
 Este experimento mide cuánto cambia el BPB de Pícaro al conservar más historial durante la inferencia. Usa los cinco checkpoints de [ArthurOstapenko, PR 82](https://github.com/cervanteslabs/parametro-golfo/pull/82) sin reentrenar ni modificar un solo tensor. Las entradas de entrenamiento siguen teniendo 1.000 tokens. **La longitud de evaluación pasa de 1.000 a 8.192** y con ella cambia el reparto de ventanas de lm-eval. La comparación debe interpretarse teniendo en cuenta esa diferencia.
 
