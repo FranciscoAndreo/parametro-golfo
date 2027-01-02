@@ -1285,5 +1285,14 @@
     "public": 1.0030363093189818,
     "repo": "javiermtinez/minigolfo-mhc-stream-s101",
     "rev": "0972000e82ae8a8fb1fb00dc5492c534805dde48"
+  },
+  {
+    "pr": 368,
+    "authors": [
+      "brainsqueezer"
+    ],
+    "public": 0.94915972000976,
+    "repo": "ramonparada/minigolfo-ns5-path4-sa5",
+    "rev": "f0095cdca475d16f2dbb548f6b18e37ea5ffe83b"
   }
 ]
