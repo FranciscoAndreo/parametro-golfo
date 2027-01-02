@@ -1240,5 +1240,14 @@
     "public": 0.9266479339248728,
     "repo": "neorichi/minigolfo-ultragolfo-v9-fin-texto",
     "rev": "12250b0588ee5759a672b3803dc64f0aa116c6e3"
+  },
+  {
+    "pr": 361,
+    "authors": [
+      "alejandrolavandeira"
+    ],
+    "public": 0.9292023090912074,
+    "repo": "Champikch/minigolfo-lexical-copy-moe-gen10",
+    "rev": "e1a6d403194a19e8f9165a6d25f0599975e0ff22"
   }
 ]
