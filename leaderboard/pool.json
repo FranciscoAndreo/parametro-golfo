@@ -1267,5 +1267,14 @@
     "public": 0.9257315555717459,
     "repo": "Pablosc528/minigolfo-paola-conjunta",
     "rev": "2dbe8fe389a50f97dfce761d52dae6567e0e2ddf"
+  },
+  {
+    "pr": 365,
+    "authors": [
+      "aballano"
+    ],
+    "public": 0.942258701996112,
+    "repo": "Aballano/baia-moe128g-soap2d-ns5-minigolfo-s101",
+    "rev": "2536c481138b6d63514885e4f0fa6303f8c12170"
   }
 ]
