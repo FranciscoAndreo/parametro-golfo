@@ -1249,5 +1249,14 @@
     "public": 0.9292023090912074,
     "repo": "Champikch/minigolfo-lexical-copy-moe-gen10",
     "rev": "e1a6d403194a19e8f9165a6d25f0599975e0ff22"
+  },
+  {
+    "pr": 362,
+    "authors": [
+      "marc-1212"
+    ],
+    "public": 1.0690223609601581,
+    "repo": "marc-1212/minigolfo-loop-moe16-2p4x2p2-apv-v2",
+    "rev": "db5eb67266792059ba47afe7c1cdd3020f583f7e"
   }
 ]
