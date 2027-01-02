@@ -1276,5 +1276,14 @@
     "public": 0.942258701996112,
     "repo": "Aballano/baia-moe128g-soap2d-ns5-minigolfo-s101",
     "rev": "2536c481138b6d63514885e4f0fa6303f8c12170"
+  },
+  {
+    "pr": 366,
+    "authors": [
+      "jamarlli"
+    ],
+    "public": 1.0030363093189818,
+    "repo": "javiermtinez/minigolfo-mhc-stream-s101",
+    "rev": "0972000e82ae8a8fb1fb00dc5492c534805dde48"
   }
 ]
